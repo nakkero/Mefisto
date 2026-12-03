@@ -1,0 +1,10 @@
+http://srv.reseller-italiatv.nhlfan.net/get.php?username=Mirco&password=egnJjx7&type=m3u_plus&output=ts
+http://accountv3289.smartgw.st/get.php?username=salmic&password=2Wo37T5lUj&type=m3u_plus
+http://ru7cqsdwg.warstarlive.com:6923/get.php?username=marittimo66&password=123432345&type=m3u_plus
+http://srv14762.tservone.lol:8080/get.php?username=nellix3&password=nellino&type=m3u_plus
+http://netfly.oldadventure.org:23000/get.php?username=iptvchannel@protonmail.com251117-2&password=5YN3tHWaC6&type=m3u_plus 
+http://br4tgxawlnq.warstarlive.com:6923/get.php?username=Pasquale&password=LEn6VHIwTu&type=m3u_plus
+http://nicol.casacam.net/get.php?username=niko_alexkoara&password=924426&type=m3u_plus
+http://srv.reseller-italiatv.nhlfan.net/get.php?username=Antani&password=cjhrydA&type=m3u_plus&output=ts
+http://srv.reseller-italiatv.nhlfan.net/get.php?username=Chiara&password=tUPjQ9x&type=m3u_plus&output=ts
+https://harborpoint.prtstre.com/get.php?username=BENNYFIGLIO&password=ieiLexjvDB&type=m3u_plus&output=ts
