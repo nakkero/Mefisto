@@ -1,2 +1,1 @@
 http://srv14762.tservone.lol:8080/get.php?username=nellix3&password=nellino&type=m3u_plus 
-http://srv.reseller-italiatv.nhlfan.net/get.php?username=Mirco&password=egnJjx7&type=m3u_plus
