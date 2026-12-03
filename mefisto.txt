@@ -1,6 +1,1 @@
-http://accountv3289.smartgw.st/get.php?username=salmic&password=2Wo37T5lUj&type=m3u_plus
 http://srv14762.tservone.lol:8080/get.php?username=nellix3&password=nellino&type=m3u_plus 
-http://nicol.casacam.net/get.php?username=niko_alexkoara&password=924426&type=m3u_plus
-https://harborpoint.prtstre.com/get.php?username=BENNYFIGLIO&password=ieiLexjvDB&type=m3u_plus&output=ts
-http://smarterswin.goldsecurepro.com:80/get.php?username=gaetano5papa&password=sasy&type=m3u_plus&output=m3u8
-http://smarterswin.goldsecurepro.com:80/get.php?username=amicomezzonemario&password=13102023&type=m3u_plus&output=m3u8
