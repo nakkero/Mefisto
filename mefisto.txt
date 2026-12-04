@@ -1,5 +1,1 @@
 http://srv14762.tservone.lol:8080/get.php?username=nellix3&password=nellino&type=m3u_plus 
-http://hulu.oldadventure.org:23000/get.php?username=RDlvd8v1ZP&password=7JnAF8GWNF&type=m3u&output=mpegts
-http://hulu.oldadventure.org:23000/get.php?username=QkQZq4C7xZ&password=tPmkQWxOJk&type=m3u&output=mpegts
-http://hulu.oldadventure.org:23000/get.php?username=fZx9KZVMuw&password=HiEfRFCMyi&type=m3u&output=mpegts
-http://hulu.oldadventure.org:23000/get.php?username=ABlZDp5fTd&password=5aefmFzZ59&type=m3u&output=mpegts
